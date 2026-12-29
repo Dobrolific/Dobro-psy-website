@@ -41,7 +41,7 @@ document.querySelectorAll('.faq-question').forEach(button => {
 const contactForm = document.getElementById('contactForm');
 contactForm.addEventListener('submit', () => {
     const btn = contactForm.querySelector('button[type="submit"]');
-    btn.textContent = 'Se trimite...';
+    btn.textContent = document.documentElement.lang === 'en' ? 'Sending...' : 'Se trimite...';
     btn.disabled = true;
 });
 

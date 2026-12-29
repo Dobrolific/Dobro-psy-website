@@ -226,6 +226,28 @@ h4 { font-size: 1.1rem; font-weight: 600; }
     transition: var(--transition);
 }
 
+/* --- LANGUAGE SWITCH --- */
+.nav-links {
+    margin-left: auto;
+}
+
+.lang-switch {
+    display: flex;
+    flex-shrink: 0;
+    margin-left: 20px;
+    padding: 6px;
+}
+
+.lang-switch svg {
+    display: block;
+    border-radius: 3px;
+    box-shadow: 0 0 0 1px var(--color-border);
+}
+
+.lang-switch:hover {
+    opacity: 0.75;
+}
+
 /* --- HERO --- */
 .hero {
     padding: 160px 0 100px;
@@ -869,6 +891,12 @@ h4 { font-size: 1.1rem; font-weight: 600; }
 
 /* --- RESPONSIVE --- */
 @media (max-width: 1024px) {
+    .nav-links {
+        gap: 20px;
+    }
+    .lang-switch {
+        margin-left: 8px;
+    }
     .services-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -887,6 +915,13 @@ h4 { font-size: 1.1rem; font-weight: 600; }
 @media (max-width: 768px) {
     .nav-toggle {
         display: flex;
+        order: 2;
+    }
+
+    .lang-switch {
+        order: 1;
+        margin-left: auto;
+        margin-right: 12px;
     }
 
     .nav-links {
